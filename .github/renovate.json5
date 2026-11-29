@@ -5,7 +5,9 @@
   ],
   separateMultipleMajor: true,
   // HashiCorp releases on its own cadence; abandonment warnings are noise here.
-  dependencyDashboardReportAbandonment: false,
+  dependencyDashboard: {
+    reportAbandonment: false,
+  },
   ignorePaths: [
     'Formula/copywrite.rb',
     'Formula/enos.rb',
