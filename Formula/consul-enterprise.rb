@@ -7,27 +7,27 @@ class ConsulEnterprise < Formula
 
   if OS.mac? && Hardware::CPU.intel?
     url "#{HashicorpMirror.url}/consul/#{version}/consul_#{version}_darwin_amd64.zip"
-    sha256 "131df7a314a6e266d8286d9141d5f7d8717746b2aa24dafa3ac3c7397bcb357a"
+    sha256 "30f30bad00d318dea33d0fc350cc055884d2680e5c228d0f4a967c99d4c0ca1c"
   end
 
   if OS.mac? && Hardware::CPU.arm?
     url "#{HashicorpMirror.url}/consul/#{version}/consul_#{version}_darwin_arm64.zip"
-    sha256 "911fed82485cddc2a25c8212988e8469bd746220254285033c2e4fc26f36ee09"
+    sha256 "a01d4b0b3fd31d6dd7d400438f0246179877ab7a2f1309ea328d1f53cb285b8e"
   end
 
   if OS.linux? && Hardware::CPU.intel?
     url "#{HashicorpMirror.url}/consul/#{version}/consul_#{version}_linux_amd64.zip"
-    sha256 "30f484b5e97b042f41196698e460915806e4b2b35ab1c7efb7a6a875479868d4"
+    sha256 "de9ae4ce2c87d85b1a856477fd5524c4433c3350450cf27000e4c91f2ef98d35"
   end
 
   if OS.linux? && Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
     url "#{HashicorpMirror.url}/consul/#{version}/consul_#{version}_linux_arm.zip"
-    sha256 "9831466387c704885d419bef31b9b11d334b85bc3e03000ca83cc46a2c3abb4d"
+    sha256 "55944a10acd2f4488c45c7c81b17c240bad086ad36cecda587176b74addfd471"
   end
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
     url "#{HashicorpMirror.url}/consul/#{version}/consul_#{version}_linux_arm64.zip"
-    sha256 "96ab1596780fa592c064dc93c4fb3260ba2a717f1b6f3b4660340048dd26b646"
+    sha256 "d463655fa9202ef4bd3d519ffc3822d23d125260ccdd3a70fca01d83e4477511"
   end
 
   conflicts_with "consul-enterprise"
