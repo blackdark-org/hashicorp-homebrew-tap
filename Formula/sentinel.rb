@@ -3,7 +3,7 @@ require_relative "../lib/hashicorp_mirror"
 class Sentinel < Formula
   desc "Sentinel"
   homepage "https://docs.hashicorp.com/sentinel"
-  version "0.41.0"
+  version "0.41.1"
 
   if OS.mac? && Hardware::CPU.intel?
     url "#{HashicorpMirror.url}/sentinel/#{version}/sentinel_#{version}_darwin_amd64.zip"
