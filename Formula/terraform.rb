@@ -7,27 +7,27 @@ class Terraform < Formula
 
   if OS.mac? && Hardware::CPU.intel?
     url "#{HashicorpMirror.url}/terraform/#{version}/terraform_#{version}_darwin_amd64.zip"
-    sha256 "66b472dcc36cf770d83757ed4d002c476174842c05c68637b40a7e99519cf3e1"
+    sha256 "f5dc415ff9368b0856f3c97c90191bf4715f9f9cfcbd6e9c9926515cd1f9f2c4"
   end
 
   if OS.mac? && Hardware::CPU.arm?
     url "#{HashicorpMirror.url}/terraform/#{version}/terraform_#{version}_darwin_arm64.zip"
-    sha256 "da0c7ef278a911347862758e7573a5907365e66485c2637cf5c217c5e227992e"
+    sha256 "1ec818694f4905a016f34daf131ea6e8a058d1c8fb031eca3b63a19d1f22d184"
   end
 
   if OS.linux? && Hardware::CPU.intel?
     url "#{HashicorpMirror.url}/terraform/#{version}/terraform_#{version}_linux_amd64.zip"
-    sha256 "e6f16b2f0b137ee5729caa8c4e79a3bae4ee261acd198a1fcfa8584a6296605b"
+    sha256 "c020da3e2b9e6ab1484119034bfe4233aa2b1669fc10e2455edded020ccd0510"
   end
 
   if OS.linux? && Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
     url "#{HashicorpMirror.url}/terraform/#{version}/terraform_#{version}_linux_arm.zip"
-    sha256 "cd4dfed6a2c310f736e33b9e2f3ddcd86c81b392e5d31b51cb55462e6f19e452"
+    sha256 "b15cf5293c9570ceb7522383701060e226280b9536f8b97a1449a70e234c5ac8"
   end
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
     url "#{HashicorpMirror.url}/terraform/#{version}/terraform_#{version}_linux_arm64.zip"
-    sha256 "858e08c181a76b6b223e8c767a8e983922eebe2d062db949a2de66ce040c368c"
+    sha256 "f776c79bfd8ab9c2ddef36a2a2c27b8b44f9cd0ab56f7e6ce1e39e5884a985db"
   end
 
   conflicts_with "terraform"
