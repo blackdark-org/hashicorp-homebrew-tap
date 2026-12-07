@@ -3,31 +3,31 @@ require_relative "../lib/hashicorp_mirror"
 class Consul < Formula
   desc "Consul"
   homepage "https://www.consul.io"
-  version "2.1.0"
+  version "2.1.1"
 
   if OS.mac? && Hardware::CPU.intel?
     url "#{HashicorpMirror.url}/consul/#{version}/consul_#{version}_darwin_amd64.zip"
-    sha256 "40e614b6bf47e85387c7a9f65b97e4f0a6f21057c4e50e1b05cbc4691b338d99"
+    sha256 "35cc5605dfa97e796b6195944b0be1f7b39571a9b89f5159b36224a50d33c25e"
   end
 
   if OS.mac? && Hardware::CPU.arm?
     url "#{HashicorpMirror.url}/consul/#{version}/consul_#{version}_darwin_arm64.zip"
-    sha256 "236d6a579c5fcfb065f416bd3a296ad199a1116c2667481bffdfdc60a5e61468"
+    sha256 "f8ab4b38edbabb4fe789491e007711122d47a4ef3c60f81cf1d82f3ce071bad2"
   end
 
   if OS.linux? && Hardware::CPU.intel?
     url "#{HashicorpMirror.url}/consul/#{version}/consul_#{version}_linux_amd64.zip"
-    sha256 "a9c9cdf1ed93bd29a9671b02e5433131f3f777bab16c076fcef712a2820bfe33"
+    sha256 "af7da1643d57c7283c6c87a38de587a29ee81d2e6d96596e5afd3234e5d5be60"
   end
 
   if OS.linux? && Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
     url "#{HashicorpMirror.url}/consul/#{version}/consul_#{version}_linux_arm.zip"
-    sha256 "6bea91aca838972fe709554787bccbefc8913948456dbec90a9db32dc72b679c"
+    sha256 "50d5c74e17a3ebd1994f346a4039cccdab46b80b6d7ac31975c9e82afa219281"
   end
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
     url "#{HashicorpMirror.url}/consul/#{version}/consul_#{version}_linux_arm64.zip"
-    sha256 "eb34b81592e25eadb3fbc553afb2036004dcd316d99a1a8e40a177fde4e0e537"
+    sha256 "9cd72f44d1bbaad083f84f2cb99fa96d00bc53bfc8a84c45b5b963a776a2ef56"
   end
 
   conflicts_with "consul"
