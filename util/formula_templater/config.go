@@ -6,13 +6,11 @@ import (
 	"github.com/hashicorp/hcl/v2/hclsimple"
 )
 
-// Config configuration top level options
 type Config struct {
 	Formulae []FormulaConfig `hcl:"formula,block"`
 	Casks    []CaskConfig    `hcl:"cask,block"`
 }
 
-// FormulaConfig all required formula data
 type FormulaConfig struct {
 	Product       string `hcl:"product"`
 	Variant       string `hcl:"variant,optional"`
@@ -51,7 +49,6 @@ type CaskConfig struct {
 	CaskPkg string `hcl:"cask_pkg,optional"`
 }
 
-// Architectures architecture support
 type Architectures struct {
 	DarwinAmd64    bool `hcl:"darwin_amd64"`
 	DarwinAmd64SHA string

@@ -5,7 +5,7 @@ import (
 	"os"
 )
 
-// Usage: formula_templater <product> <version> <configPath>
+// Usage: formula_templater [-cask] <product> <version> <configPath>
 // Example: formula_templater vault 1.6.3 ./config.hcl
 func main() {
 	if len(os.Args) < 4 || len(os.Args) > 5 {
