@@ -32,7 +32,7 @@ See `README.md` for the user-facing pipeline description.
   see the workflow's header comment for why).
 - `.github/workflows/ci.yml` - builds/tests the Go tool, runs `brew audit --strict`
   against every formula/cask via a symlinked local tap.
-- `.github/workflows/zizmor.yml` - hardening gate for `.github/**` itself.
+- zizmor runs in the `config-lint` job of `.github/workflows/ci.yml` and lints `.github/workflows`.
 
 ## Commit messages
 
