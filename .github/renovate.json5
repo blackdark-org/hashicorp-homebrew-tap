@@ -70,6 +70,19 @@
       ],
     },
     {
+      // Casks are macOS-only: Linux CI cannot brew fetch them, so their
+      // sha256 is warn-only there. A version-only cask PR could pass CI
+      // and automerge before renovate-sync pushes regenerated checksums.
+      // Keep casks manual until CI verifies cask checksums.
+      matchDatasources: [
+        'custom.hashicorpReleases',
+      ],
+      matchFileNames: [
+        '/^Casks/hashicorp-[^/]+\\.rb$/',
+      ],
+      automerge: false,
+    },
+    {
       matchDepNames: [
         'Homebrew/actions',
       ],
