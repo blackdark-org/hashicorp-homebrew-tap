@@ -70,14 +70,6 @@
       ],
     },
     {
-      // Aikido, 2026-12-07: HashiCorp release signing keys stolen on 2026-12-05. Delete this rule
-      // once HashiCorp confirms remediation.
-      matchDatasources: [
-        'custom.hashicorpReleases',
-      ],
-      enabled: false,
-    },
-    {
       matchDepNames: [
         'Homebrew/actions',
       ],
