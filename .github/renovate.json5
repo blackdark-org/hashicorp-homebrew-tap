@@ -59,7 +59,7 @@
       matchDatasources: [
         'custom.hashicorpReleases',
       ],
-      minimumReleaseAge: '7 days',
+      minimumReleaseAge: '3 days',
       automerge: true,
       automergeType: 'pr',
       automergeStrategy: 'squash',
