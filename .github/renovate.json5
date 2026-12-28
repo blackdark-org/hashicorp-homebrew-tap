@@ -59,7 +59,7 @@
       matchDatasources: [
         'custom.hashicorpReleases',
       ],
-      minimumReleaseAge: '7 days',
+      minimumReleaseAge: '3 days',
       automerge: true,
       automergeType: 'pr',
       automergeStrategy: 'squash',
@@ -68,14 +68,6 @@
       labels: [
         'automated-version-bump',
       ],
-    },
-    {
-      // Aikido, 2026-12-07: HashiCorp release signing keys stolen on 2026-12-05. Delete this rule
-      // once HashiCorp confirms remediation.
-      matchDatasources: [
-        'custom.hashicorpReleases',
-      ],
-      enabled: false,
     },
     {
       matchDepNames: [
