@@ -3,26 +3,26 @@ require_relative "../lib/hashicorp_mirror"
 class VaultEnterprise < Formula
   desc "Vault Enterprise"
   homepage "https://www.vaultproject.io"
-  version "2.2.2+ent"
+  version "2.2.3+ent"
 
   if OS.mac? && Hardware::CPU.intel?
     url "#{HashicorpMirror.url}/vault/#{version}/vault_#{version}_darwin_amd64.zip"
-    sha256 "bdb333de9768b9002b1726f0747799e4e6c7100349974fd279f467ba7ee7d94b"
+    sha256 "9bcd8a6a1cff16d09a0acca725010660a844e8c4ef3474f2a0477be2b33c75f9"
   end
 
   if OS.mac? && Hardware::CPU.arm?
     url "#{HashicorpMirror.url}/vault/#{version}/vault_#{version}_darwin_arm64.zip"
-    sha256 "5aec68de3739616da9109493006292526fd701c8aa4617c7d710c068b333bb90"
+    sha256 "31254a9b1b5cb3834728c679f0ad654925408afc00343006d7e2ad5f8e3bdd00"
   end
 
   if OS.linux? && Hardware::CPU.intel?
     url "#{HashicorpMirror.url}/vault/#{version}/vault_#{version}_linux_amd64.zip"
-    sha256 "23199c7d6d15789507d91890116d2e5c2d7495dd82fe4d9572954b2b50cedfbd"
+    sha256 "e8402b523975b0671d4d183a65a9e6cd46a108cfe05cbf43a24a0c7b39abf33d"
   end
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
     url "#{HashicorpMirror.url}/vault/#{version}/vault_#{version}_linux_arm64.zip"
-    sha256 "bc1291499867d1385c0145ea8ec560b8f1eb6e02698162bf214ca22de7ed0237"
+    sha256 "d158a421836e2ad87fa432928f378e0848777d6d9b3f15da10431501263dc637"
   end
 
   conflicts_with "vault-enterprise"
